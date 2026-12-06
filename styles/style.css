@@ -1,9 +1,9 @@
-/* General */
+
+/* General /
 
 @font-face {
     font-family: vazir;
     src: url(./fonts/Vazirmatn-VariableFont_wght.ttf);
-   
 }
 :root{
   --green:#1f543a ;
@@ -15,14 +15,28 @@
   --popup: rgba(0, 0, 0, 0.5);
 }
 
+/ جلوگیری از اسکرول افقی و بزرگ شدن بی‌رویه صفحه /
+html, body {
+    margin: 0;
+    padding: 0;
+    max-width: 100%;
+    overflow-x: hidden; 
+}
+
 html{
     font-size: 85.5%;
     scroll-behavior: smooth;
 }
-body{
 
+body{
     font-family: vazir , Arial, Helvetica, sans-serif;
     direction: rtl;
+}
+
+/ جلوگیری از بیرون زدن عکس‌های بزرگ از صفحه /
+img {
+    max-width: 100%;
+    height: auto;
 }
 
 .button{
@@ -34,14 +48,13 @@ body{
     font-weight: 600;
     text-decoration: none;
     transition: 0.2s ease-in-out;
-   
 }
 
 .button-yellow {
  background-color: var(--Yellow);
     color: var(--green);
-
 }
+
 .button-green {
  background-color: var(--green);
     color: var(--Yellow);
@@ -59,10 +72,12 @@ body{
 .yellow {
     color: var(--Yellow);
 }
+
 h1 , h2 {
     font-size: 4rem;
     margin: 0;
 }
+
 p {
     font-size: 1.5rem;
 }
@@ -71,7 +86,7 @@ a {
     text-decoration: none;
 }
 
-/* Header */
+/ Header /
 .header{
     direction: rtl;
     display: flex;
@@ -83,28 +98,32 @@ a {
     background: url(../images/banner.jpg) ;
     background-repeat: no-repeat;
     background-size: cover;
+    background-position: center;
 }
+
 .navbar {
     width: 100%; 
     display: flex;
     justify-content: flex-start;
     align-items: center;
 }
+
 .nav-item {
-text-decoration: none;
-color: var(--White);
-background-color: var(--Nav-button);
-margin: 0.5rem;
-font-size:  2rem;
-padding: 0.5rem 1rem;
-border-radius: 1rem;
-transition: 0.2s ease-in-out;
+    text-decoration: none;
+    color: var(--White);
+    background-color: var(--Nav-button);
+    margin: 0.5rem;
+    font-size:  2rem;
+    padding: 0.5rem 1rem;
+    border-radius: 1rem;
+    transition: 0.2s ease-in-out;
 }
 
 .nav-item:hover {
     background-color: var(--Nav-hover);
     transform: translateY(0.2rem)
 }
+
 .burger {
     background-color: var(--White);
     height: 5rem;
@@ -119,42 +138,9 @@ transition: 0.2s ease-in-out;
     width: 50rem;
 }
 
-
-
-.button{
-    background-color: var(--Yellow);
-    color: var(--green);
-    border-radius: 2rem;
-    padding: 1rem 2rem;
-    font-size: 3rem;
-    font-weight: 600;
-    text-decoration: none;
-    transition: 0.2s ease-in-out;
-   
-}
-
-.button-yellow{
- background-color: var(--Yellow);
-    color: var(--green);
-
-}
-
-.button-green {
-    background-color: var(--green);
-    color: var(--Yellow);
-}
-
-.button-yellow:hover,
-.button-green:hover {
-    background-color: var(--green);
-}
-
-
 .header .button{
-      margin-bottom: 2rem;
+    margin-bottom: 2rem;
 }
-
-
 
 @media only screen and (max-width: 600px) {
     .header {
@@ -170,22 +156,19 @@ transition: 0.2s ease-in-out;
     }
 
     @keyframes burger {
-        from {
-            opacity: 0;
-        }
-        to {
-            opacity: 1;
-        }
+        from { opacity: 0; }
+        to { opacity: 1; }
     }
-.burger {
-    display: flex;
-}
+
+    .burger {
+        display: flex;
+    }
     .logo{
         width:30rem;
     }
 }
 
-/* Menu */
+/ Menu /
 
 .menu {
     background-color: var(--Yellow);
@@ -212,13 +195,12 @@ transition: 0.2s ease-in-out;
     display: flex;
     flex-direction: column;
     justify-content:  space-between;
-   cursor: pointer;
-   transition: 0.2s ease-in-out;
-   margin: 3rem 0;
-
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+    margin: 3rem 0;
 }
 
-menu-item:hover {
+.menu-item:hover {
     transform: scale(1.02);
 }
 
@@ -234,32 +216,33 @@ menu-item:hover {
 .menu-item-image{
     border-radius: 2rem;
     margin-bottom: -5rem;
+    width: 100%;
 }
 
-@media only screen and (max-width:992) {
+@media only screen and (max-width:992px) {
     .menu-items {
         grid-template-columns: 40% 40%;
-
     }
 }
-
 
 @media only screen and (max-width:600px) {
     .menu-items {
         grid-template-columns: 90%;
-
     }
 }
-/* comments */
+
+/ comments */
 .comments {
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: space-between;
 }
-  
+
 .comments h2 {
-    color: var(--Yellow);
+    color: va
+
+r(--Yellow);
     text-align: center;
     padding: 2rem;
 }
@@ -270,19 +253,17 @@ menu-item:hover {
     grid-template-columns: 15% 15% 15%;
     justify-content: space-evenly;
     align-content: space-between;
-
 }
 
 .comment-item {
     display: flex;
     flex-direction: column;
-     justify-content: space-between;
-     margin: 3rem 0;
+    justify-content: space-between;
+    margin: 3rem 0;
 }
 
 .comment-item-animation {
     animation: comments 0.5s;
-
 }
 
 @keyframes comments {
@@ -299,8 +280,8 @@ menu-item:hover {
 .comment-item-image {
     border-radius: 50%;
     box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    width: 100%;
 }
-
 
 .comment-item-text h3 {
     text-align: center;
@@ -315,22 +296,19 @@ menu-item:hover {
     padding-left: 2rem;
 }
 
-@media only screen and (max-width:992) {
+@media only screen and (max-width:992px) {
     .comment-items {
         grid-template-columns: 30% 30%;
-
     }
 }
-
 
 @media only screen and (max-width:600px) {
     .comment-items {
         grid-template-columns: 50%;
-
     }
 }
 
-/* About us */
+/* About us /
 
 .about-us {
     display: flex;
@@ -361,7 +339,6 @@ menu-item:hover {
     .about-us {
         flex-direction: column;
         padding: 2rem 0;
-
     }
 
     .about-us-image, .about-us-text{
@@ -369,7 +346,7 @@ menu-item:hover {
     }
 }
 
-/* Footer */
+/ Footer */
 
 .footer {
     color: var(--green);
@@ -383,7 +360,6 @@ menu-item:hover {
 
 .footer h2 {
     font-size: 2rem;
-
 }
 
 .contact-us, .form {
@@ -396,6 +372,7 @@ menu-item:hover {
     background-color: var(--White);
     padding: 2rem;
     border-radius: 1rem;
+    box-sizing: border-box; 
 }
 
 .contact-us-item {
@@ -442,12 +419,12 @@ menu-item:hover {
     background-color: var(--Yellow);
     color: var(--green);
     padding: 2rem;
- box-sizing: border-box;
-text-indent: 1rem;
-border-radius: 1rem;
-width: 90%;
-font-size: 1.5rem;
-transition:  0.2s ease-in-out;
+    box-sizing: border-box;
+    text-indent: 1rem;
+    border-radius: 1rem;
+    width: 90%;
+    font-size: 1.5rem;
+    transition:  0.2s ease-in-out;
 }
 
 .form select {
@@ -481,72 +458,68 @@ transition:  0.2s ease-in-out;
     color: var(--White);
 }
 
-@media only screen and (max-width:7333px) 
+@media only screen and (max-width:768px) 
 {
     .footer {
         flex-direction: column;
     }
 
     .contact-us, .form{
-        width: 80%;
+        width: 80%; 
+        margin-bottom: 2rem;
     }
 
     .contact-us {
         margin-bottom: 2rem;
     }
-      }
+}
 
-      .float {
-        position: fixed;
-        bottom: 1.5rem;
-        right: 1.5rem;
-        background-color: var(--White);
-        border: solid var(--green);
-        border-radius: 50%;
-      }
+.float {
+    posit
 
-      /* Popup */
+ion: fixed;
+    bottom: 1.5rem;
+    right: 1.5rem;
+    background-color: var(--White);
+    border: solid var(--green);
+    border-radius: 50%;
+}
 
-      .popup-hide {
-        display: none;
+/* Popup */
 
-      }
+.popup-hide {
+    display: none;
+}
 
-      .popup {
-        position: fixed;
-        width: 100%;
-        height: 100vh;
-        bottom: 0;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        background-color: var(--popup);
-        animation: fadeIn 1s;
+.popup {
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    bottom: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--popup);
+    animation: fadeIn 1s;
+}
 
-      }
+.popup-message{
+    width:50%;
+    height: 40vh;
+    background-color: var(--White);
+    border: solid var(--green);
+    color: var(--Yellow); 
+    border-radius: 1rem;
+    padding: 1rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    animation: fadeIn 1s;
+}
 
-      .popup-message{
-        width:50%;
-        height: 40vh;
-        background-color: var(--White);
-        border: solid var(--green);
-        color: var(--yellow);
-        border-radius: 1rem;
-        padding: 1rem;
-        text-align: center;
-        display: flex;
-        flex-direction: column;
-        justify-content: space-evenly;
-        align-items: center;
-         animation: fadeIn 1s;
-      }
-
-      @keyframes fadeIn {
-        from{
-            opacity: 0;
-        }
-        to {
-            opacity: 1;
-        }
-      }
-    
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
