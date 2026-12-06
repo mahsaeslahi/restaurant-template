@@ -1,5 +1,4 @@
-
-/* General /
+/* General */
 
 @font-face {
     font-family: vazir;
@@ -15,7 +14,7 @@
   --popup: rgba(0, 0, 0, 0.5);
 }
 
-/ جلوگیری از اسکرول افقی و بزرگ شدن بی‌رویه صفحه /
+/* جلوگیری از اسکرول افقی و بزرگ شدن بی‌رویه صفحه */
 html, body {
     margin: 0;
     padding: 0;
@@ -33,7 +32,7 @@ body{
     direction: rtl;
 }
 
-/ جلوگیری از بیرون زدن عکس‌های بزرگ از صفحه /
+/* جلوگیری از بیرون زدن عکس‌های بزرگ از صفحه */
 img {
     max-width: 100%;
     height: auto;
@@ -86,7 +85,7 @@ a {
     text-decoration: none;
 }
 
-/ Header /
+/* Header */
 .header{
     direction: rtl;
     display: flex;
@@ -159,7 +158,7 @@ a {
         from { opacity: 0; }
         to { opacity: 1; }
     }
-
+    
     .burger {
         display: flex;
     }
@@ -168,7 +167,7 @@ a {
     }
 }
 
-/ Menu /
+/* Menu */
 
 .menu {
     background-color: var(--Yellow);
@@ -230,19 +229,16 @@ a {
         grid-template-columns: 90%;
     }
 }
-
-/ comments */
+/* comments */
 .comments {
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: space-between;
 }
-
+  
 .comments h2 {
-    color: va
-
-r(--Yellow);
+    color: var(--Yellow);
     text-align: center;
     padding: 2rem;
 }
@@ -308,7 +304,7 @@ r(--Yellow);
     }
 }
 
-/* About us /
+/* About us */
 
 .about-us {
     display: flex;
@@ -346,7 +342,7 @@ r(--Yellow);
     }
 }
 
-/ Footer */
+/* Footer */
 
 .footer {
     color: var(--green);
@@ -457,7 +453,6 @@ r(--Yellow);
     background-color: var(--green);
     color: var(--White);
 }
-
 @media only screen and (max-width:768px) 
 {
     .footer {
@@ -475,9 +470,7 @@ r(--Yellow);
 }
 
 .float {
-    posit
-
-ion: fixed;
+    position: fixed;
     bottom: 1.5rem;
     right: 1.5rem;
     background-color: var(--White);
