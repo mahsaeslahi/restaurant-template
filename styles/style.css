@@ -1,15 +1,4 @@
-/* General */
 
-@font-face {
-    font-family: vazir;
-    src: url(./fonts/Vazirmatn-VariableFont_wght.ttf);
-}
-:root{
-  --green:#1f543a ;
-  --Yellow:#ebdaa8;
-  --Black: #000000;
-  --White: #ffffff;
-  --Nav-button: rgba(255, 255, 255, 0.05);
   --Nav-hover: rgba(255, 255, 255, 0.1);
   --popup: rgba(0, 0, 0, 0.5);
 }
